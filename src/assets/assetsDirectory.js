@@ -284,6 +284,21 @@ import desktop_2 from "./desktop/desktop-2.png"
 import videoMarcoMobil from "./intro/video_mobil.png"
 import videoMarcoDesktop from "./intro/video_desktop.png"
 
+import winner_title from "./winners/winners-title.png"
+import winner_bckg from "./winners/winners-bckg.png"
+import winner_bckg_desktop from "./winners/winners-bckg-desktop.png"
+
+import winner_button from "./winners/winners-button.png"
+import winner_weapon_phantom_osiris from "./winners/Premios_Phantom - Osiris.png"
+import winner_weapon_bk57_space_race from "./winners/Premios_BK 57 - Space Race.png"
+import winner_weapon_qq9_sigrun from "./winners/Premios_QQ9 Sigrun.png"
+import winner_weapon_fennec_death_engine from "./winners/Premios_Fennec - Death Engine.png"
+import winner_weapon_locus_schism from "./winners/Premios_Locus - Schism.png"
+import winner_weapon_dl_q33_deep_shark from "./winners/Premios_DL Q33 - Deep Shark (2).png"
+import winner_weapon_nikto_stronghold from "./winners/Premios_Nikto - Stronghold.png"
+import winner_weapon_dark_shepherd_astral_marauder from "./winners/Premios_Dark Shepherd - Astral Marauder.png"
+import winner_weapon_cr56_amax_feral_tusk from "./winners/Premios_CR-56 AMAX - Feral Tusk.png"
+
 const mascots_slider_1 = "https://file.verdanskcodm.com/mascots/slider/slider_1.png"
 const mascots_slider_2 = "https://file.verdanskcodm.com/mascots/slider/slider_2.png"
 const mascots_slider_3 = "https://file.verdanskcodm.com/mascots/slider/slider_3.png"
@@ -349,6 +364,11 @@ const videoDesktop = "https://file.verdanskcodm.com/videos/SV_LOGO_Loop_Aweb.mp4
 export { NavBar_Header, NavBar_Menu, NavBar_Logo, NavBar_bckg, commonWallpaperM, commonWallpaperD, Intro_date_banner, desktop_calendar, desktop_ghost_banner, desktop_info,
     desktop_1, desktop_2, desktop_3, desktop_4, desktop_5, desktop_6, desktop_7, desktop_8, desktop_9, tk_icon,
     growan, sheik, jacquez, topher, squad_winner2,
+    winner_title, winner_bckg, winner_button,
+    winner_bckg_desktop,
+    winner_weapon_phantom_osiris, winner_weapon_bk57_space_race, winner_weapon_qq9_sigrun,
+    winner_weapon_fennec_death_engine, winner_weapon_locus_schism, winner_weapon_dl_q33_deep_shark,
+    winner_weapon_nikto_stronghold, winner_weapon_dark_shepherd_astral_marauder, winner_weapon_cr56_amax_feral_tusk,
     Intro_ghost, Intro_hashtag, Intro_logo, Intro_banner, Intro_bckg, Intro_sticker1, vide_bckg, Information_banner, Information_bckg, Mascots_title, Mascots_banner, 
     creators_banner, creators_button, creators_title, creators_bckg, faqs_banner, faqs_button, faqs_title, faqs_bckg,
     rulebook, Mascots_bckg, calendar, EventButton, calendar_bckg, desktop_menu,

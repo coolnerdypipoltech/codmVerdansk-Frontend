@@ -41,10 +41,10 @@
 }
 .intro-hashtag {
     width: auto;
-    height: 60px;
+    height: 168px;
     position: absolute;
     z-index: 12; 
-    top: 680px;
+    top: 650px;
 }
 
 .intro-description{
@@ -63,9 +63,9 @@
 .intro-ghost{
     position: absolute;
     width: auto;
-    height: 202px;
-    left: -20px;
-    top: 770px;
+    height: 180px;
+    left: -50px;
+    top: 1000px;
     z-index: 1;
 }
 
@@ -191,7 +191,7 @@
     width: auto;
     height: 13vw;
     left: 50%;
-    top: 113%;
+    top: 104%;
     transform: translate(-50%, -50%);
     z-index: 12;
 }
@@ -268,20 +268,26 @@
 }
 .intro-hashtag-desktop {
     width: auto;
-    height: 4.5vw;
+    height: 6.5vw;
     position: absolute;
     z-index: 12; 
-    top: 95%;
+    top: 125%;
     left: 50%;
     transform: translate(-50%, -50%);
+    cursor: pointer;
 }
+
+.intro-hashtag-desktop:hover {
+    transform: translate(-50%, -50%) scale(1.1);
+}
+
 .intro-sticker1-desktop {
     width: auto;
     height: 13vw;
     position: absolute;
     z-index: 2;
-    top: 10%;
-    left: 85%;
+    top: 100%;
+    left: 0%;
     transform: translate(-50%, -50%);
     animation: up-down 3s ease-in-out infinite;
 }
@@ -300,10 +306,10 @@
     width: auto;
     height: 29vw;
     z-index: 2;
-    top: 93%;
+    top: 125%;
     height: 200px;
     width: 20px;
-    left: 42%;
+    left: 37%;
     transform: scaleX(-1);
 }
 

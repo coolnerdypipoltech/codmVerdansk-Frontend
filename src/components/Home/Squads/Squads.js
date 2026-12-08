@@ -7,7 +7,7 @@ import {
   squad_winner,
   squad_banner,
   squad_winner2,
-  Intro_winner,
+  winner_button,
   mobil_bckg2,
 } from "../../../assets/assetsDirectory";
 
@@ -15,10 +15,11 @@ import { useViewport } from "../../../context/ViewportContext";
 import Reveal from "../../Reveal/Reveal";
 import FrameAnimation from "../../FrameAnimation/FrameAnimation"
 import SquadItem from "../../SquadItem/SquadItem";
-
+import { useNavigate } from "react-router-dom";
 import useNearViewport from "../../../hooks/useNearViewport";
 
 const Squads = () => {
+  const navigate = useNavigate();
   const { isMobile } = useViewport();
   const [bgRef, bgNear] = useNearViewport();
 
@@ -38,7 +39,7 @@ const Squads = () => {
             justifyContent: "flex-start",
           }}
         >
-          <img src={Intro_winner} alt="title" className="squad-title"></img>
+          <img src={winner_button} onClick={() => {navigate("/winners"); window.scrollTo(0, 0);}} alt="title" className="squad-title"></img>
 
           <img src={squad_title} alt="title" className="squad-title2"></img>
           <p className="squad-text">

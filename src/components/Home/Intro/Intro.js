@@ -3,9 +3,8 @@ import "./Intro.css";
 import Reveal from "../../Reveal/Reveal";
 import FrameAnimation from "../../FrameAnimation/FrameAnimation";
 import {
-  Intro_logo,
-  Intro_hashtag,
-  Intro_winner,
+  winner_title,
+  winner_button,
   Intro_bckg,
   Intro_bckg2,
   desktop_bckg_1,
@@ -15,7 +14,6 @@ import {
   sticker_Disparo_f3,
   sticker_walkt_1,
   sticker_walkt_2,
-  intro_confidencial,
   sticker_ghost_main_f1,
   sticker_ghost_main_f2,
   sticker_ghost_main_f3,
@@ -82,7 +80,7 @@ const Intro = () => {
               />
 
           <Reveal>
-              <img src={Intro_hashtag} alt="hashtag" className="intro-hashtag"></img>
+              <img src={winner_title} alt="hashtag" className="intro-hashtag"></img>
           </Reveal>
 
           <Reveal>
@@ -93,16 +91,12 @@ const Intro = () => {
           <video controls muted autoPlay src="https://file.verdanskcodm.com/videos/9X16_MASTER_SENAL%20VERDANSK_AFTERMOVIE.mp4" className="intro-video-marco2"></video>
 
           
-          <p className="intro-winner-text">
-            <span style={{ color: "white" }}>La señal transmite<br></br>
-            los </span>  nombres más TOP.
-          </p>
           
           <Reveal>
             <div
               style={{
                 position: "absolute",
-                top: "780px",
+                top: "1000px",
                 height: "500px",
                 left: "86%",
                 width: "1px",
@@ -160,19 +154,15 @@ const Intro = () => {
           <Reveal>
             <img
               loading="lazy"
-              src={Intro_winner}
+              src={winner_title}
               alt="Intro Winner"
               className="intro-winner-desktop"
             />
           </Reveal>
 
-          <p className="intro-winner-text-desktop">
-            <span style={{color: "white"}}>La señal transmite <br></br>
-            los</span> nombres más TOP.
-          </p>
 
           <Reveal>
-              <img src={Intro_hashtag} alt="hashtag" className="intro-hashtag-desktop"></img>
+              <img src={winner_button} alt="hashtag" className="intro-hashtag-desktop" onClick={() => {navigate("/winners"); window.scrollTo(0, 0);}}></img>
           </Reveal>
 
 
@@ -190,7 +180,7 @@ const Intro = () => {
             <div
               style={{
                 position: "absolute",
-                left: "58%",
+                left: "65%",
                 top: "105%",
                 height: "300px",
                 width: "1px",
